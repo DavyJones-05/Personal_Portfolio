@@ -1,0 +1,59 @@
+header {
+    background: #4f46e5;
+    color: white;
+    padding: 20px 40px;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.text-content h1 {
+    margin: 0;
+    font-size: 40px;
+}
+
+.tagline {
+    margin-top: 8px;
+    font-size: 18px;
+    color: #e0e7ff;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+.logo {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid white;
+    object-fit: cover;
+}
+.box-section {
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    box-sizing: border-box;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+#Education-section {
+    border: none;
+    padding: 0;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+#column1,
+#column2,
+#column3 {
+    flex: 1;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
